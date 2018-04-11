@@ -10,7 +10,7 @@ Below you will find a table of contents to our entire collection of technical do
 --- Cross Platform, MultiCurrency Wallet<br>
 --- Available Platforms<br>
 --- The Developers<br>
---**Key Storage**
+--**Key Storage**<br>
 --- About ReactCoin<br>
 --- Storage Diagram <br>
 --- State Of The Keys<br>
@@ -21,7 +21,7 @@ Below you will find a table of contents to our entire collection of technical do
 --- EOS Powered <br>
 --- View BW EOS-Based Contracts <br>
 --- Bench Open APIs <br>
---**Utilization of Blockchains / Currencies**
+--**Utilization of Blockchains / Currencies**<br>
 ---**BitShares Introduction & Integrations** <br>
 ---- Introduction <br>
 ---- Blockchain Data <br>
