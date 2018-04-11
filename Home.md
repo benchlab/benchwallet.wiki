@@ -5,7 +5,7 @@ We worked hard on developing a cross-platform multicurrency crypto wallet that w
 Below you will find a table of contents to our entire collection of technical documents for BenchWallet. We continually update these docs, so always check back for future updates, newly added currencies, roadmap updates and of course, new BenchWallet releases. Have at it.  
 
 ## Table Of Contents
--**Welcome** <br>
+- ### Welcome <br>
 ***
 -- BenchWallet Introduction<br>
 --- Cross Platform, MultiCurrency Wallet<br>
