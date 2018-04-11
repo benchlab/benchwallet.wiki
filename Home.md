@@ -21,7 +21,7 @@ Below you will find a table of contents to our entire collection of technical do
 --- BIP39 Standard <br>
 ---**Crypto-Based Library Usage**<br>
 ---- BitSharesjs Library<br>
----- EOSjs and eos-ecc Libraries<br>
+---- EOSjs and eosjs-ecc Libraries<br>
 ---- bitcoinlib-js Library<br>
 ---- bitcoincash-js Library<br>
 ---- litecoinlib-js Library<br>
