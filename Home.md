@@ -5,23 +5,23 @@ We worked hard on developing a cross-platform multicurrency crypto wallet that w
 Below you will find a table of contents to our entire collection of technical documents for BenchWallet. We continually update these docs, so always check back for future updates, newly added currencies, roadmap updates and of course, new BenchWallet releases. Have at it.  
 
 ## Table Of Contents
-- Welcome <br>
+-**Welcome** <br>
 -- BenchWallet Introduction<br>
 --- Cross Platform, MultiCurrency Wallet<br>
 --- Available Platforms<br>
 --- The Developers<br>
-#### Key Storage
+--**Key Storage**
 --- About ReactCoin<br>
 --- Storage Diagram <br>
 --- State Of The Keys<br>
-#### Wallet Backups <br>
+--**Wallet Backups** <br>
 --- Mnemonic Strategy <br>
 --- Import Process <br>
-#### Decentralization <br>
+--**Decentralization** <br>
 --- EOS Powered <br>
 --- View BW EOS-Based Contracts <br>
 --- Bench Open APIs <br>
-#### Utilization of Blockchains / Currencies
+--**Utilization of Blockchains / Currencies**
 ---**BitShares Introduction & Integrations** <br>
 ---- Introduction <br>
 ---- Blockchain Data <br>
@@ -81,7 +81,7 @@ Below you will find a table of contents to our entire collection of technical do
 ---- dashcore-lib Library Usage <br>
 ---- How Wallets Are Created<br>
 --- Currency Roadmap <br>
-#### Our Vision <br>
+--**Our Vision** <br>
 --- Bench Ecosystem<br>
 --- BenchChain<br>
 --- BenchTrade<br>
@@ -89,14 +89,9 @@ Below you will find a table of contents to our entire collection of technical do
 --- BenchCharts<br>
 --- BenchMarket<br>
 --- BenchPhone<br>
-#### Meet The Team & Bench Developers <br>
---- Stan Larimer<br>
---- Michael Taggart<br>
---- Asher<br>
---- Jared Rice Sr.<br>
---- Digital Lucifer<br>
---- Very Freeman<br>
---- Ted East<br>
+
+## Who Is Behind Bench? 
+
 
 
 
