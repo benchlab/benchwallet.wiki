@@ -10,21 +10,17 @@ Below you will find a table of contents to our entire collection of technical do
 --- Cross Platform, MultiCurrency Wallet<br>
 --- Available Platforms<br>
 --- The Developers<br>
-<br><br>
 #### Key Storage
 --- About ReactCoin<br>
 --- Storage Diagram <br>
 --- State Of The Keys<br>
-<br><br>
 -- Wallet Backups <br>
 --- Mnemonic Strategy <br>
----<br>
-<br><br>
--- Decentralization <br>
+--- Import Process <br>
+#### Decentralization <br>
 --- EOS Powered <br>
---- Smart Contracts <br>
+--- View BW EOS-Based Contracts <br>
 --- Bench Open APIs <br>
-<br><br>
 #### Utilization of Blockchains / Currencies
 ##### BitShares Introduction & Integrations <br>
 ---- Introduction <br>
@@ -33,7 +29,6 @@ Below you will find a table of contents to our entire collection of technical do
 ---- Application/Wallet Functions <br>
 ---- BitSharesjs Library Usage<br>
 ---- How Wallets Are Created<br>
-<br><br>
 ##### EOS Introduction & Integrations <br>
 ---- Introduction <br>
 ---- EOS DAPP Framework <br>
@@ -42,42 +37,36 @@ Below you will find a table of contents to our entire collection of technical do
 ---- Application/Wallet Functions <br>
 ---- EOSjs Library Usage <br>
 ---- How Wallets Are Created<br>
-<br><br>
 ##### Bitcoin Introduction & Integrations <br>
 ---- Introduction <br>
 ---- Blockchain Data <br>
 ---- Application/Wallet Functions <br>
 ---- bitcoinlib-js Library Usage<br>
 ---- How Wallets Are Created<br>
-<br><br> 
 ##### Litecoin Introduction & Integrations <br>
 ---- Introduction <br>
 ---- Blockchain Data <br>
 ---- Application/Wallet Functions <br>
 ---- litecorelib-js Library Usage <br>
 ---- How Wallets Are Created<br>
-<br><br>
 ##### Ripple Introduction & Integrations <br>
 ---- Introduction <br>
 ---- Blockchain Data <br>
 ---- Application/Wallet Functions <br>
 ---- ripple-lib Library Usage <br>
 ---- How Wallets Are Created<br>
-<br><br>
 ##### Ripple Introduction & Integrations <br>
 ---- Introduction <br>
 ---- Blockchain Data <br>
 ---- Application/Wallet Functions <br>
 ---- Web3.js Library Usage <br>
 ---- How Wallets Are Created<br>
-<br><br>
 ##### STEEM Introduction & Integrations <br>
 ---- Introduction <br>
 ---- Blockchain Data <br>
 ---- Application/Wallet Functions <br>
 ---- How Wallets Are Created<br>
 ---- steem-js <br>
-<br><br>
 ##### BitcoinCash Introduction & Integrations <br>
 ---- Introduction <br>
 ---- Blockchain Data <br>
@@ -85,7 +74,6 @@ Below you will find a table of contents to our entire collection of technical do
 ---- Web3.js Library Usage <br>
 ---- How Wallets Are Created<br>
 ---- bitcoincashjs <br>
-<br><br>
 ##### DASH Introduction & Integrations <br>
 ---- Introduction <br>
 ---- Blockchain Data <br>
@@ -93,7 +81,6 @@ Below you will find a table of contents to our entire collection of technical do
 ---- dashcore-lib Library Usage <br>
 ---- How Wallets Are Created<br>
 --- Currency Roadmap <br>
-<br><br>
 #### Our Vision <br>
 --- Bench Ecosystem<br>
 --- BenchChain<br>
@@ -102,7 +89,6 @@ Below you will find a table of contents to our entire collection of technical do
 --- BenchCharts<br>
 --- BenchMarket<br>
 --- BenchPhone<br>
-<br><br>
 #### Meet The Team & Bench Developers <br>
 --- Stan Larimer<br>
 --- Michael Taggart<br>
