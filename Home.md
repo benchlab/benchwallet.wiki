@@ -9,7 +9,17 @@ Below you will find a table of contents to our entire collection of technical do
 -- BenchWallet Introduction<br>
 --- Cross Platform, MultiCurrency Wallet<br>
 --- Available Platforms<br>
---- The Developers<br>
+--**Underneath The Hood**<br>
+--- ReactJS Web-Frontend<br>
+--- React-Native Mobile Buildout<br>
+--- Redux Application State<br>
+--- Ant Design Guidelines<br>
+--- Electron Implementation For Desktop<br>
+--- BIP39 Standard <br>
+--- Crypto-Based Library Usage<br>
+---- BitSharesjs Library<br>
+---- BitSharesjs Library<br>
+---- BitSharesjs Library<br>
 --**Key Storage**<br>
 --- About ReactCoin<br>
 --- Storage Diagram <br>
@@ -27,7 +37,6 @@ Below you will find a table of contents to our entire collection of technical do
 ---- Blockchain Data <br>
 ---- Confidential Transactions<br>
 ---- Application/Wallet Functions <br>
----- BitSharesjs Library Usage<br>
 ---- How Wallets Are Created<br>
 ---**EOS Introduction & Integrations** <br>
 ---- Introduction <br>
