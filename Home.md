@@ -16,10 +16,16 @@ Below you will find a table of contents to our entire collection of technical do
 --- Ant Design Guidelines<br>
 --- Electron Implementation For Desktop<br>
 --- BIP39 Standard <br>
---- Crypto-Based Library Usage<br>
+---**Crypto-Based Library Usage**<br>
 ---- BitSharesjs Library<br>
----- BitSharesjs Library<br>
----- BitSharesjs Library<br>
+---- EOSjs Library<br>
+---- bitcoinlib-js Library<br>
+---- bitcoincash-js Library<br>
+---- litecoinlib-js Library<br>
+---- ripple-lib Library<br>
+---- Web3 Javascript Library<br>
+---- dashcore-lib Library<br>
+---- steem-js Library<br>
 --**Key Storage**<br>
 --- About ReactCoin<br>
 --- Storage Diagram <br>
@@ -50,44 +56,36 @@ Below you will find a table of contents to our entire collection of technical do
 ---- Introduction <br>
 ---- Blockchain Data <br>
 ---- Application/Wallet Functions <br>
----- bitcoinlib-js Library Usage<br>
 ---- How Wallets Are Created<br>
 ---**Litecoin Introduction & Integrations** <br>
 ---- Introduction <br>
 ---- Blockchain Data <br>
 ---- Application/Wallet Functions <br>
----- litecorelib-js Library Usage <br>
 ---- How Wallets Are Created<br>
 ---**Ripple Introduction & Integrations** <br>
 ---- Introduction <br>
 ---- Blockchain Data <br>
 ---- Application/Wallet Functions <br>
----- ripple-lib Library Usage <br>
 ---- How Wallets Are Created<br>
 ---**Ethereumn Introduction & Integrations** <br>
 ---- Introduction <br>
 ---- Blockchain Data <br>
 ---- Application/Wallet Functions <br>
----- Web3.js Library Usage <br>
 ---- How Wallets Are Created<br>
 ---**STEEM Introduction & Integrations** <br>
 ---- Introduction <br>
 ---- Blockchain Data <br>
 ---- Application/Wallet Functions <br>
 ---- How Wallets Are Created<br>
----- steem-js <br>
 ---**BitcoinCash Introduction & Integrations** <br>
 ---- Introduction <br>
 ---- Blockchain Data <br>
 ---- Application/Wallet Functions <br>
----- Web3.js Library Usage <br>
 ---- How Wallets Are Created<br>
----- bitcoincashjs <br>
 ---**DASH Introduction & Integrations** <br>
 ---- Introduction <br>
 ---- Blockchain Data <br>
 ---- Application/Wallet Functions <br>
----- dashcore-lib Library Usage <br>
 ---- How Wallets Are Created<br>
 --- Currency Roadmap <br>
 --**Our Vision** <br>
