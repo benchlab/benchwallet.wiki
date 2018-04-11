@@ -7,10 +7,11 @@ Below you will find a table of contents to our entire collection of technical do
 ## Table Of Contents
 ### Welcome
 ***
--- BenchWallet Introduction<br>
+### BenchWallet Introduction
+***
 --- Cross Platform, MultiCurrency Wallet<br>
 --- Available Platforms<br>
-#### Underneath The Hood 
+### Underneath The Hood 
 ***
 --- ReactJS Web-Frontend<br>
 --- React-Native Mobile Buildout<br>
@@ -28,18 +29,22 @@ Below you will find a table of contents to our entire collection of technical do
 ---- Web3 Javascript Library<br>
 ---- dashcore-lib Library<br>
 ---- steem-js Library<br>
---**Key Storage**<br>
+### Key Storage 
+***
 --- About ReactCoin<br>
 --- Storage Diagram <br>
 --- State Of The Keys<br>
---**Wallet Backups** <br>
+### Wallet Storage
+***
 --- Mnemonic Strategy <br>
 --- Import Process <br>
---**Decentralization** <br>
+### Decentralization
+***
 --- EOS Powered <br>
 --- View BW EOS-Based Contracts <br>
 --- Bench Open APIs <br>
---**Utilization of Blockchains / Currencies**<br>
+### Utilization of Blockchains / Currencies
+***
 ---**BitShares Introduction & Integrations** <br>
 ---- Introduction <br>
 ---- Blockchain Data <br>
@@ -90,7 +95,8 @@ Below you will find a table of contents to our entire collection of technical do
 ---- Application/Wallet Functions <br>
 ---- How Wallets Are Created<br>
 --- Currency Roadmap <br>
---**Our Vision** <br>
+### Our Vision**
+***
 --- Bench Ecosystem<br>
 --- BenchChain<br>
 --- BenchTrade<br>
