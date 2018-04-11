@@ -10,7 +10,8 @@ Below you will find a table of contents to our entire collection of technical do
 -- BenchWallet Introduction<br>
 --- Cross Platform, MultiCurrency Wallet<br>
 --- Available Platforms<br>
---**Underneath The Hood**<br>
+#### Underneath The Hood 
+***
 --- ReactJS Web-Frontend<br>
 --- React-Native Mobile Buildout<br>
 --- Redux Application State<br>
