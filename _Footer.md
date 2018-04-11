@@ -1,0 +1,1 @@
+For more documentation and support articles, please go to https://docs.getbench.com/wallet/
