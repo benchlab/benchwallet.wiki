@@ -6,6 +6,7 @@ Below you will find a table of contents to our entire collection of technical do
 
 ## Table Of Contents
 -**Welcome** <br>
+***
 -- BenchWallet Introduction<br>
 --- Cross Platform, MultiCurrency Wallet<br>
 --- Available Platforms<br>
